@@ -1,0 +1,57 @@
+{
+  "name": "fnbaileys",
+  "version": "1.0.0",
+  "description": "Fast and stable WhatsApp bot connector with pairing code & QR support - Optimized for Termux F-Droid",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "node src/installer.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "termux",
+    "pairing-code",
+    "qrcode",
+    "telegram",
+    "discord",
+    "hosting",
+    "fast-response",
+    "no-delay",
+    "stabil",
+    "fnbaileys"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "qrcode-terminal": "^0.12.0",
+    "chalk": "^4.1.2",
+    "pino": "^8.17.2",
+    "pino-pretty": "^10.3.1",
+    "node-fetch": "^2.7.0",
+    "ws": "^8.16.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.2",
+    "jimp": "^0.22.10",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "ytdl-core": "^4.11.5",
+    "node-webpmux": "^3.2.0",
+    "color": "^4.2.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/fnbaileys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/fnbaileys/issues"
+  },
+  "homepage": "https://github.com/yourusername/fnbaileys#readme"
+}
